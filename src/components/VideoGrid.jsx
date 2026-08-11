@@ -4,10 +4,10 @@ import ust from '../assets/ust.jpg';
 const videos = [
   {
     id: 1,
-    thumbnail: '', // Isi URL/path gambar thumbnail di sini
+    thumbnail: '', 
     duration: '10:25',
-    avatar: '', // Isi URL/path foto profil channel di sini
-    title: 'Ini dia Caranya ngedit video!',
+    avatar: '', 
+    title: 'Ini dia Caranya ngedit video!!',
     channel: 'Asep sedih',
     views: '10 rb x ditonton',
     uploadedAt: '4 hari yang lalu'
@@ -17,7 +17,7 @@ const videos = [
     thumbnail: '',
     duration: '15:40',
     avatar: {ust},
-    title: 'ini dia Hukumnya Suudzon!',
+    title: 'ini dia Hukumnya Suudzon!!',
     channel: 'Ust lahadalia lc.MA',
     views: '10 jt x ditonton',
     uploadedAt: '1 menit yang lalu'
